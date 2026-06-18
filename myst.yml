@@ -76,6 +76,11 @@ project:
   - Extreme events
   - Peru
   github: https://github.com/impact-scholars/vega-jacome-2026-peru-compound-extremes
+  options:
+    youtube: https://youtu.be/bG0QwhbYmwc?t=2880
+  downloads:
+  - title: Seminar Presentation
+    url: https://youtu.be/bG0QwhbYmwc?t=2880
   bibliography:
   - bib.bib
   doi: 10.5281/zenodo.20625481
